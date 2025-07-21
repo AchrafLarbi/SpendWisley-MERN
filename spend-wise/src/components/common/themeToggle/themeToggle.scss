@@ -1,0 +1,63 @@
+.theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .toggle-track {
+    width: 56px;
+    height: 28px;
+    border-radius: 20px;
+    position: relative;
+    transition: all 0.3s ease;
+    
+    &.light {
+      background: linear-gradient(135deg, #74b9ff, #0984e3);
+    }
+    
+    &.dark {
+      background: linear-gradient(135deg, #2d3436, #636e72);
+    }
+
+    .toggle-thumb {
+      position: absolute;
+      top: 2px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.3s ease;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    &.light .toggle-thumb {
+      transform: translateX(2px);
+    }
+
+    &.dark .toggle-thumb {
+      transform: translateX(28px);
+    }
+
+    .icon {
+      font-size: 14px;
+      
+      &.sun {
+        color: #f39c12;
+      }
+      
+      &.moon {
+        color: #6c5ce7;
+      }
+    }
+  }
+
+  &:hover .toggle-track {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  }
+}
